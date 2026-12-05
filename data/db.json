@@ -9,7 +9,7 @@
    "currency": "EGP",
    "target_price": 6400.0,
    "added_at": "2026-11-17T02:31:19+00:00",
-   "last_checked": "2026-12-05T00:57:35+00:00",
+   "last_checked": "2026-12-05T09:03:49+00:00",
    "last_price": 73990.0,
    "last_in_stock": true,
    "lowest_price": 70888.0,
@@ -78,13 +78,13 @@
    "currency": "EGP",
    "target_price": null,
    "added_at": "2026-11-17T02:58:50+00:00",
-   "last_checked": "2026-12-05T00:57:38+00:00",
+   "last_checked": "2026-12-05T09:03:55+00:00",
    "last_price": null,
    "last_in_stock": null,
    "lowest_price": null,
    "highest_price": null,
    "last_error": "timed out (the store may block automated requests)",
-   "error_count": 47,
+   "error_count": 48,
    "history": [],
    "sid": "ad2cd784"
   },
@@ -96,7 +96,7 @@
    "currency": "EGP",
    "target_price": null,
    "added_at": "2026-11-17T03:09:27+00:00",
-   "last_checked": "2026-12-05T00:58:07+00:00",
+   "last_checked": "2026-12-05T09:04:22+00:00",
    "last_price": 73970.0,
    "last_in_stock": true,
    "lowest_price": 59959.0,
@@ -205,7 +205,7 @@
    "currency": "EGP",
    "target_price": null,
    "added_at": "2026-11-17T03:22:39+00:00",
-   "last_checked": "2026-12-05T00:58:12+00:00",
+   "last_checked": "2026-12-05T09:04:25+00:00",
    "last_price": 6499.0,
    "last_in_stock": true,
    "lowest_price": 6440.0,
@@ -310,7 +310,7 @@
    "currency": "EGP",
    "target_price": null,
    "added_at": "2026-11-17T04:04:19+00:00",
-   "last_checked": "2026-12-05T00:58:15+00:00",
+   "last_checked": "2026-12-05T09:04:30+00:00",
    "last_price": 28500.0,
    "last_in_stock": true,
    "lowest_price": 25549.43,
@@ -390,6 +390,11 @@
     },
     {
      "t": "2026-12-04T08:37:55+00:00",
+     "p": 28500.0,
+     "s": true
+    },
+    {
+     "t": "2026-12-05T09:04:30+00:00",
      "p": 28500.0,
      "s": true
     }
