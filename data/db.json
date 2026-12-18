@@ -9,13 +9,13 @@
    "currency": "EGP",
    "target_price": 6400.0,
    "added_at": "2026-11-17T02:31:19+00:00",
-   "last_checked": "2026-12-18T13:52:26+00:00",
+   "last_checked": "2026-12-18T18:54:17+00:00",
    "last_price": 73000.0,
    "last_in_stock": true,
    "lowest_price": 70888.0,
    "highest_price": 74990.0,
    "last_error": "blocked by Amazon captcha",
-   "error_count": 2,
+   "error_count": 3,
    "history": [
     {
      "t": "2026-11-17T02:31:19+00:00",
@@ -98,13 +98,13 @@
    "currency": "EGP",
    "target_price": null,
    "added_at": "2026-11-17T02:58:50+00:00",
-   "last_checked": "2026-12-18T13:52:30+00:00",
+   "last_checked": "2026-12-18T18:54:22+00:00",
    "last_price": null,
    "last_in_stock": null,
    "lowest_price": null,
    "highest_price": null,
    "last_error": "timed out (the store may block automated requests)",
-   "error_count": 77,
+   "error_count": 78,
    "history": [],
    "sid": "ad2cd784"
   },
@@ -116,7 +116,7 @@
    "currency": "EGP",
    "target_price": null,
    "added_at": "2026-11-17T03:09:27+00:00",
-   "last_checked": "2026-12-18T13:52:57+00:00",
+   "last_checked": "2026-12-18T18:54:50+00:00",
    "last_price": 65500.0,
    "last_in_stock": true,
    "lowest_price": 59959.0,
@@ -278,6 +278,11 @@
      "t": "2026-12-17T16:35:07+00:00",
      "p": 65500.0,
      "s": true
+    },
+    {
+     "t": "2026-12-18T18:54:50+00:00",
+     "p": 65500.0,
+     "s": true
     }
    ],
    "sid": "d03abb0e"
@@ -290,7 +295,7 @@
    "currency": "EGP",
    "target_price": null,
    "added_at": "2026-11-17T03:22:39+00:00",
-   "last_checked": "2026-12-18T13:53:01+00:00",
+   "last_checked": "2026-12-18T18:54:55+00:00",
    "last_price": 6799.0,
    "last_in_stock": true,
    "lowest_price": 6440.0,
@@ -432,6 +437,11 @@
      "t": "2026-12-17T16:35:10+00:00",
      "p": 6799.0,
      "s": true
+    },
+    {
+     "t": "2026-12-18T18:54:55+00:00",
+     "p": 6799.0,
+     "s": true
     }
    ],
    "sid": "f9be2dab"
@@ -445,13 +455,13 @@
    "currency": "EGP",
    "target_price": null,
    "added_at": "2026-11-17T04:04:19+00:00",
-   "last_checked": "2026-12-18T13:53:04+00:00",
+   "last_checked": "2026-12-18T18:54:58+00:00",
    "last_price": 28200.0,
    "last_in_stock": true,
    "lowest_price": 25549.43,
    "highest_price": 28577.19,
    "last_error": "blocked by Amazon captcha",
-   "error_count": 2,
+   "error_count": 3,
    "history": [
     {
      "t": "2026-11-18T02:27:17+00:00",
