@@ -9,13 +9,13 @@
    "currency": "EGP",
    "target_price": 6400.0,
    "added_at": "2026-11-17T02:31:19+00:00",
-   "last_checked": "2026-12-27T00:48:16+00:00",
+   "last_checked": "2026-12-27T07:14:33+00:00",
    "last_price": 73990.0,
    "last_in_stock": true,
    "lowest_price": 70888.0,
    "highest_price": 74990.0,
-   "last_error": "blocked by Amazon captcha",
-   "error_count": 5,
+   "last_error": null,
+   "error_count": 0,
    "history": [
     {
      "t": "2026-11-17T02:31:19+00:00",
@@ -106,6 +106,11 @@
      "t": "2026-12-25T10:31:28+00:00",
      "p": 73990.0,
      "s": true
+    },
+    {
+     "t": "2026-12-27T07:14:33+00:00",
+     "p": 73990.0,
+     "s": true
     }
    ],
    "sid": "51967cff"
@@ -118,13 +123,13 @@
    "currency": "EGP",
    "target_price": null,
    "added_at": "2026-11-17T02:58:50+00:00",
-   "last_checked": "2026-12-27T00:48:18+00:00",
+   "last_checked": "2026-12-27T07:14:36+00:00",
    "last_price": null,
    "last_in_stock": null,
    "lowest_price": null,
    "highest_price": null,
    "last_error": "timed out (the store may block automated requests)",
-   "error_count": 112,
+   "error_count": 113,
    "history": [],
    "sid": "ad2cd784"
   },
@@ -136,7 +141,7 @@
    "currency": "EGP",
    "target_price": null,
    "added_at": "2026-11-17T03:09:27+00:00",
-   "last_checked": "2026-12-27T00:48:47+00:00",
+   "last_checked": "2026-12-27T07:15:04+00:00",
    "last_price": 63500.0,
    "last_in_stock": true,
    "lowest_price": 59959.0,
@@ -355,7 +360,7 @@
    "currency": "EGP",
    "target_price": null,
    "added_at": "2026-11-17T03:22:39+00:00",
-   "last_checked": "2026-12-27T00:48:52+00:00",
+   "last_checked": "2026-12-27T07:15:06+00:00",
    "last_price": 6789.0,
    "last_in_stock": true,
    "lowest_price": 6440.0,
@@ -555,7 +560,7 @@
    "currency": "EGP",
    "target_price": null,
    "added_at": "2026-11-17T04:04:19+00:00",
-   "last_checked": "2026-12-27T00:48:55+00:00",
+   "last_checked": "2026-12-27T07:15:10+00:00",
    "last_price": 28200.0,
    "last_in_stock": true,
    "lowest_price": 25549.43,
